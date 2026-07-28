@@ -1,0 +1,1 @@
+alert tcp any any -> any any (msg:"NMAP SYN SCAN DETECTED"; flags:S; sid:1000001; rev:1;)
